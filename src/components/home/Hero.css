@@ -1,0 +1,46 @@
+.hero-container{
+    background-color: var(--purple-colour);
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 60px;
+    height: 646px;
+}
+.image-container{
+    width: 658px;
+} 
+.content-container{
+    position: relative;
+    background-color: white;
+    width: 520px;
+    height: 520px;
+    border-radius: 100%;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    gap: 16px;
+}
+.bottom-icecream{
+    width: 160px;
+}
+.content-container button{
+    background-color: var(--purple-colour);
+    border: none;
+    width: 303px;
+    height: 62px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    border-radius: 30px;
+    position: absolute;
+    bottom: 130px;
+    gap: 12px;
+}
+.content-container p{
+    margin-bottom: 32px;
+}

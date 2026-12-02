@@ -1,0 +1,43 @@
+.intro-container{
+    position: relative;
+    display: grid;
+    grid-template-columns: repeat(10, 1fr);
+    gap: 60px;
+    width: 100%;
+    padding: 60px 0 60px 0;
+}
+h1{
+    font-family: var(--font-heading);
+    font-size: 60px;
+    color: var(--dark-colour);
+}
+h1 span{
+    color: var(--primary-colour)
+}
+.intro-image{
+    grid-column: 3/6;
+}
+.intro-content{
+    grid-column: 6/10;
+}
+.triangle{
+    position: absolute;
+    right: 200px;
+    top: 160px;
+}
+.rig{
+    position: absolute;
+    bottom: 0;
+    right: 50px;
+}
+.intro-content button{
+    background-color: var(--primary-colour);
+    width: 248px;
+    height: 62px;
+    border: none;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}

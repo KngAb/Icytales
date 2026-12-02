@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Archivo:ital,wght@0,100..900;1,100..900&family=Berkshire+Swash&display=swap');
+
+/*Reset*/
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html{
+    scroll-behavior: smooth;
+}
+body{
+    font-family: 'Archivo', sans-serif;
+    background-color: #ffffff;
+    color: #646464;
+    line-height: 1.6;
+}
+button, input, textarea, select{
+    font: inherit;
+}
+button{
+    cursor: pointer;
+}
+a{
+    text-decoration: none;
+    color: inherit;
+}
+img{
+    max-width: 100%;
+    display: block;
+}
+
+/*Global Design*/
+:root{
+    --font-primary: 'Archivo', sans-serif;
+    --font-heading: 'Berkshire Swash', sans-serif;
+    --purple-colour: #683292;
+    --primary-colour: #F83D8E;
+    --light-colour: #ffffff  ;
+    --dark-colour: #0F0200;
+}
+
+/*Not Found Page*/
+.error-page{
+    height: 600px;
+    max-width: 1920px;
+    max-height: 1200px;
+    background: linear-gradient(-45deg,  #F5F9FC, #F8EAE1, #EFD7EF, #EAF8F9);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}
+.error-page button{
+    background-color: var(--primary-colour);
+    border-radius: 30px;
+    border: 1px solid var(--primary-colour);
+
+}
+.error-page button:hover{
+    background-color: var(--light-colour);
+    border: 1px solid var(--primary-colour);
+    color: var(--primary-colour);
+}

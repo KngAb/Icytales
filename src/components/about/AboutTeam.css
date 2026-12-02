@@ -1,0 +1,50 @@
+.icon{
+    width: 45px;
+    height: 45px;
+    color: var(--primary-colour);
+}
+.about-team{
+    background: linear-gradient(-45deg,  #F5F9FC, #F8EAE1, #EFD7EF, #EAF8F9);
+    padding-bottom: 20vh;
+}
+.about-team-heading{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding-top: 8vh;
+}
+.about-team-grid{
+    display: flex;
+    align-items: center;
+    /* justify-content: center; */
+    padding-top: 8vh;
+    gap: 20px;
+    width: 640px;
+    overflow-x: auto;
+    scrollbar-width: none;
+
+}
+.about-team-grid >*{
+    flex: 0 0 300px;
+}
+.team-card{
+    flex-direction: column;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}
+.team-socials{
+    display: flex;
+    gap: 20px;
+}
+.team-socials span{
+    cursor: pointer;
+}
+.carousel-wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}

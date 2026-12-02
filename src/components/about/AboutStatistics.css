@@ -1,0 +1,32 @@
+.statistics{
+    padding: 8vh 0 8vh 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+.statistics-grid{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 50px;
+}
+.statistics-card{
+    width: 225px;
+    height: 182px;
+    text-align: center;
+    border-bottom: 2px solid var(--primary-colour);
+    border-radius: 15px;
+    box-shadow: blur;
+}
+.statistics-card h3{
+    font-family: var(--font-heading);
+    color: var(--dark-colour);
+    font-size: 44px;
+    padding-bottom: 5vh;
+}
+sup{
+    color: var(--primary-colour);
+    font-size: 22px;
+
+}

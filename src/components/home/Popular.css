@@ -1,0 +1,42 @@
+.popular-heading{
+    text-align: center;
+}
+.popular-grid{
+    margin-top: 8vh;
+    gap: 50px;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    width: 700px;
+    min-width: 0;
+    overflow-x: auto;
+    scrollbar-width: none;
+}
+.popular-grid >*{
+    flex: 0 0 300px;
+}
+.popular-product{
+    position: relative;
+    padding: 12vh 0 16vh 0;
+    background: linear-gradient(-45deg,  #F5F9FC, #F8EAE1, #EFD7EF, #EAF8F9);
+}
+.left{
+    position: absolute;
+    top: 220px;
+    width: 180px;
+}
+.carousel-wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;  
+    max-width: 100%;
+}
+.carousel-btn{
+    position: relative;
+    cursor: pointer;
+    width: 30px; 
+    height: auto;
+}
+.carousel-btn:hover{
+    color: var(--dark-colour);
+}

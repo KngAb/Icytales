@@ -1,0 +1,27 @@
+.page-header{
+    min-height: 185px;
+    background: linear-gradient(-45deg,  #F5F9FC, #F8EAE1, #EFD7EF, #EAF8F9);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.page-header-content{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+}
+.breadcrumb{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    background-color: var(--light-colour);
+    border-radius: 30px;
+    padding: 8px 18px;
+    font-size: 11px;
+}
+.breadcrumb a{
+  color: var(--primary-colour);
+}

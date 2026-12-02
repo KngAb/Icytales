@@ -1,0 +1,31 @@
+.about-journey{
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    padding: 12vh 0 12vh 0;
+}
+.about-journey .banner{
+    position: absolute;
+    right: 0;
+    width:140px;
+}
+.about-journey-image-wrapper{
+    width: 390px;
+}
+.about-journey-content{
+    width: 560px;
+}
+.about-journey button{
+    margin-top: 8vh;
+    border: none;
+    background-color: var(--primary-colour);
+    width: 192px;
+    height: 62px;
+    border-radius: 30px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 16px;
+}

@@ -1,0 +1,18 @@
+.gelato-products{
+    height: 713px;
+}
+.gelato-heading{
+    text-align: center;
+    padding-top: 12vh;
+    padding-bottom: 10vh;
+}
+.gelato-container{
+    max-width: 1520px;
+    max-height: 624px;
+}
+.gelato-grid{
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    justify-content: center;
+}

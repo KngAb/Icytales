@@ -1,0 +1,31 @@
+.faq-heading{
+    padding-top: 10vh ;
+    text-align: center;
+}
+.faq{
+    background: linear-gradient(-45deg,  #F5F9FC, #F8EAE1, #EFD7EF, #EAF8F9);
+}
+.faq-grid{
+    padding-top: 10vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    width: 100%;
+    gap: 50px;
+    padding-bottom: 20vh;
+}
+.faq-grid span{
+    background-color: white;
+    width: 460px;
+    height: 62px;
+    flex: 0 0 40%;
+    box-sizing: border-box;
+    align-self: center;
+    display: flex;
+    align-items: center;
+    padding-left: 40px;
+    font-weight: 700;
+    font-size: 18px;
+    border-radius: 10px;
+}

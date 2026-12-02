@@ -1,0 +1,40 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Ignore a specific file
+.env
+secrets.json
+
+# Ignore an entire folder (end with a forward slash)
+node_modules/
+build/
+
+# Ignore all files with a specific extension (using * wildcard)
+*.log
+*.tmp
+
+# Exception: ignore all .txt files, EXCEPT important.txt
+*.txt
+!important.txt

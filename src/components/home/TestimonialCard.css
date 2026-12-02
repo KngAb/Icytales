@@ -1,0 +1,12 @@
+.testimonial-card{
+    width: 350px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-bottom: 2px solid var(--primary-colour);
+    border-radius: 20px;
+}
+.profile-card{
+    display: flex;
+    gap: 10px;
+}
